@@ -1,0 +1,8 @@
+NutriFoto AI - despliegue privado
+1. Crear repositorio privado en GitHub y subir los archivos de esta carpeta en la raíz.
+2. En Render (https://dashboard.render.com/) crear un Web Service conectado al repositorio.
+3. Runtime Python; build: pip install -r requirements.txt; start: gunicorn --bind 0.0.0.0:$PORT --timeout 120 app:app
+4. En Environment configurar OPENAI_API_KEY y APP_PASSWORD (contraseña larga y única). No subir secretos a GitHub.
+5. Desplegar y abrir la URL HTTPS asignada. Usuario: nutrifoto; contraseña: APP_PASSWORD.
+6. En Chrome Android, menú de tres puntos, Añadir a pantalla de inicio si está disponible.
+El historial se guarda localmente en el navegador. Las fotos se envían a la API para análisis. Los nutrientes son estimaciones. No hay sincronización automática con Samsung Health. El plan gratuito puede suspenderse por inactividad y la API puede generar cargos.

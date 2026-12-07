@@ -1,0 +1,4 @@
+flask>=3,<4
+openai>=1.70,<3
+
+gunicorn>=22,<24
